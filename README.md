@@ -74,4 +74,4 @@ The project brings together creative practice, software engineering, data archit
 
 ---
 
-**Artists, what you do is real work. You deserve tools that take you seriously.**
+**Artists, you don't need to 'get a real job.' You need real tools for the job you have.**
